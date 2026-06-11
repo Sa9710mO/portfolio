@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samuel Ortega — Freelance Web Developer</title>
+  <meta name="description" content="Desarrollador web freelance en León, GTO. Sitios codificados a mano con animación, interacción e IA integrada.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=VT323&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BOOT OVERLAY -->
+  <div id="boot" aria-hidden="true">
+    <div class="boot-lines" id="boot-lines"></div>
+    <div class="boot-skip">[ CLICK / TECLA PARA SALTAR ]</div>
+  </div>
+
+  <!-- STATUS BAR -->
+  <div class="statusbar">
+    <span class="sb-id">SYS_DEV.OS</span>
+    <span class="sb-loc">// LEÓN · GTO · MX</span>
+    <span class="sb-spacer"></span>
+    <span class="sb-stat"><span class="sb-dot"></span>DISPONIBLE</span>
+    <span class="sb-clock" id="sb-clock">--:--:--</span>
+  </div>
+
+  <!-- CUSTOM CURSOR -->
+  <div id="cursor-ring"></div>
+  <div id="cursor-dot"></div>
+
+  <!-- PARTICLES -->
+  <div id="particles"></div>
+
+  <!-- TOAST -->
+  <div id="toast">✓ ABRIENDO CLIENTE DE EMAIL...</div>
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-logo" href="#hero">S.ORTEGA</a>
+    <ul class="nav-links">
+      <li><a href="#habilidades">Skills</a></li>
+      <li><a href="#consola">Terminal</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <button class="nav-burger" id="nav-burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="vp-grid"></div>
+    <div class="retro-sun"></div>
+
+    <p class="hero-tag">&gt; PORTAFOLIO_2026.exe</p>
+    <h1>
+      Hola, soy<br>
+      <span class="name-gradient" data-text="Samuel Ortega">Samuel Ortega</span>
+    </h1>
+    <p class="hero-sub">
+      <span id="hero-sub-text"></span><span id="typed-cursor"></span>
+    </p>
+    <div class="hero-btns">
+      <a href="#proyectos" class="hero-cta">
+        <span>
+          Ver proyectos
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+               stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </span>
+      </a>
+      <a href="#contacto" class="hero-cta hero-cta-cyan">
+        <span>Iniciar proyecto</span>
+      </a>
+    </div>
+    <div class="scroll-hint">SCROLL</div>
+  </section>
+
+  <!-- STATS -->
+  <section id="stats">
+    <div class="stats-grid">
+      <div class="stat-item fi">
+        <div class="stat-num" data-target="3" data-suffix="+">0+</div>
+        <div class="stat-label">PROYECTOS LIVE</div>
+      </div>
+      <div class="stat-item fi">
+        <div class="stat-num" data-target="2" data-suffix="+">0+</div>
+        <div class="stat-label">AÑOS CODIFICANDO</div>
+      </div>
+      <div class="stat-item fi">
+        <div class="stat-num" data-target="12" data-suffix="+">0+</div>
+        <div class="stat-label">TECNOLOGÍAS</div>
+      </div>
+      <div class="stat-item fi">
+        <div class="stat-num" data-target="0" data-suffix=" templates">0</div>
+        <div class="stat-label">PLANTILLAS USADAS</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="habilidades">
+    <p class="s-label">&gt; STACK_</p>
+    <h2>Habilidades &amp; Tecnologías</h2>
+    <div class="skills-grid">
+      <div class="skill-chip fi"><span class="sk-icon">🌐</span>JavaScript</div>
+      <div class="skill-chip fi"><span class="sk-icon">🎨</span>HTML / CSS</div>
+      <div class="skill-chip fi"><span class="sk-icon">🐍</span>Python</div>
+      <div class="skill-chip fi"><span class="sk-icon">✏️</span>SVG</div>
+      <div class="skill-chip fi"><span class="sk-icon">🤖</span>Claude API</div>
+      <div class="skill-chip fi"><span class="sk-icon">🎞️</span>Animación</div>
+      <div class="skill-chip fi"><span class="sk-icon">👁️</span>Computer Vision</div>
+      <div class="skill-chip fi"><span class="sk-icon">⚛️</span>React</div>
+      <div class="skill-chip fi"><span class="sk-icon">🟢</span>Node.js</div>
+      <div class="skill-chip fi"><span class="sk-icon">▲</span>Next.js</div>
+      <div class="skill-chip fi"><span class="sk-icon">🔷</span>TypeScript</div>
+      <div class="skill-chip fi"><span class="sk-icon">💨</span>Tailwind</div>
+    </div>
+  </section>
+
+  <!-- TERMINAL / CONSOLA -->
+  <section id="consola">
+    <p class="s-label">&gt; CONSOLE_</p>
+    <h2>Consola Interactiva</h2>
+    <div class="term" id="term">
+      <div class="term-bar">
+        <span class="tdot tdot-r"></span>
+        <span class="tdot tdot-y"></span>
+        <span class="tdot tdot-g"></span>
+        <span class="ttitle">visitante@samuel-ortega: ~</span>
+      </div>
+      <div class="term-body" id="termBody">
+        <div class="term-line"><span class="term-cy">SYS_DEV.OS</span> <span class="term-mu">v2.6 — sesión iniciada</span></div>
+        <div class="term-line"><span class="term-mu">Escribe </span><span class="term-am">help</span><span class="term-mu"> y presiona Enter para ver los comandos.</span></div>
+        <div class="term-line">&nbsp;</div>
+      </div>
+      <form id="termForm" autocomplete="off">
+        <div class="term-input-row">
+          <span class="term-pr">visitante@samuel:~$</span>
+          <input id="termInput" type="text" aria-label="Entrada de terminal" spellcheck="false">
+        </div>
+      </form>
+    </div>
+    <p class="term-hint">Prueba: <b>help</b> · <b>proyectos</b> · <b>stack</b> · <b>servicios</b> · <b>contacto</b> · <b>whoami</b></p>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="proyectos">
+    <p class="s-label">&gt; WORK_</p>
+    <h2>Proyectos Destacados</h2>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">Todo</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="ia">IA</button>
+      <button class="filter-btn" data-filter="animacion">Animación</button>
+    </div>
+
+    <div class="projects-grid">
+
+      <div class="card fi" data-tags="web animacion">
+        <div class="card-icon">📖</div>
+        <h3>Beacon Hills Bestiary</h3>
+        <p>Bestiario interactivo con estética de libro encuadernado en cuero: textura agrietada en SVG, ojo que parpadea en la portada y transiciones de página con volteo 3D en CSS.</p>
+        <div class="card-tags">
+          <span class="tag">SVG</span>
+          <span class="tag">CSS 3D</span>
+          <span class="tag">Vanilla JS</span>
+          <span class="tag">Animación</span>
+        </div>
+        <a href="https://bestiario-de-los-argent.vercel.app" target="_blank" rel="noopener" class="card-link">Ver proyecto →</a>
+      </div>
+
+      <div class="card fi" data-tags="web ia">
+        <div class="card-icon">🧮</div>
+        <h3>¿Vale la Pena? — vale.exe</h3>
+        <p>Calculadora de compras que conecta con la API de Claude para dar veredictos sarcásticos sobre si tu compra vale la pena, rematada con una transición de navegación estilo horror-flash.</p>
+        <div class="card-tags">
+          <span class="tag">Claude API</span>
+          <span class="tag">Vanilla JS</span>
+          <span class="tag">UX</span>
+          <span class="tag">Micro-interacción</span>
+        </div>
+        <a href="https://vale-la-pena.vercel.app" target="_blank" rel="noopener" class="card-link">Ver proyecto →</a>
+      </div>
+
+      <div class="card fi" data-tags="web animacion">
+        <div class="card-icon">🦸</div>
+        <h3>Deadpool — Regeneración</h3>
+        <p>Página animada con una secuencia anatómica de regeneración de brazo en SVG: hueso, músculo, piel y fase de escaneo, sincronizada cuadro a cuadro.</p>
+        <div class="card-tags">
+          <span class="tag">SVG</span>
+          <span class="tag">Keyframes</span>
+          <span class="tag">Storytelling visual</span>
+        </div>
+        <a href="#consola" class="card-link">Demo próximamente →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SPECS / SISTEMA -->
+  <section id="specs">
+    <p class="s-label">&gt; SPECS_</p>
+    <h2>Specs del Sistema</h2>
+    <div class="specs-grid">
+      <div class="spec-item fi">
+        <div class="spec-lab">Entorno</div>
+        <div class="spec-val">VS Code<span class="spec-mu">+ Claude AI en el flujo de trabajo</span></div>
+      </div>
+      <div class="spec-item fi">
+        <div class="spec-lab">Frontend</div>
+        <div class="spec-val">JavaScript · HTML · CSS<span class="spec-mu">Vanilla, sin frameworks innecesarios</span></div>
+      </div>
+      <div class="spec-item fi">
+        <div class="spec-lab">Lenguajes</div>
+        <div class="spec-val">Python<span class="spec-mu">Visión por computadora · automatización</span></div>
+      </div>
+      <div class="spec-item fi">
+        <div class="spec-lab">Especialidad</div>
+        <div class="spec-val">Animación · IA<span class="spec-mu">SVG, transiciones, APIs integradas</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHOD / COMO TRABAJO -->
+  <section id="metodo">
+    <p class="s-label">&gt; METHOD_</p>
+    <h2>Cómo Trabajo</h2>
+    <div class="method-grid">
+      <div class="mcard fi">
+        <h3>Código, no plantillas</h3>
+        <p>Cada sitio se construye desde cero. Control total sobre rendimiento, detalle y comportamiento — nada de arrastrar bloques genéricos.</p>
+      </div>
+      <div class="mcard fi">
+        <h3>Obsesión por el detalle</h3>
+        <p>Hover states, transiciones, estados vacíos. Las micro-interacciones son lo que separa un sitio que funciona de uno que se recuerda.</p>
+      </div>
+      <div class="mcard fi">
+        <h3>Desarrollo con IA</h3>
+        <p>Uso IA como parte del proceso para iterar más rápido y resolver mejor — más tiempo en lo que importa, menos en lo repetitivo.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contacto">
+    <div class="contact-inner">
+      <p class="s-label">&gt; CONTACT_</p>
+      <h2>Hablemos</h2>
+      <p>
+        ¿Tienes un proyecto en mente o quieres colaborar?<br>
+        Estoy disponible para nuevas oportunidades.
+      </p>
+      <div class="contact-links">
+        <a href="mailto:samuel.ortega.100812@gmail.com" class="contact-btn primary">
+          ✉ Enviar Email
+        </a>
+        <a href="https://wa.me/524771211134" target="_blank" rel="noopener" class="contact-btn">
+          ✆ WhatsApp
+        </a>
+        <a href="https://github.com/" target="_blank" rel="noopener" class="contact-btn">
+          ⌥ GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-copy">© 2026 SAMUEL_ORTEGA · LEÓN, GTO · CODIFICADO A MANO</span>
+    <div class="footer-links">
+      <a href="mailto:samuel.ortega.100812@gmail.com">Email</a>
+      <a href="https://wa.me/524771211134" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
